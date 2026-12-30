@@ -6,6 +6,7 @@
 I use **program analysis** and **language models** to study software security and automate Java migrations.
 
 <details>
+<!-- credits:begin -->
 <summary><b>Reporter credits</b> · Nezha, File Browser, Harbor</summary>
 
 | Project | Public records |
@@ -13,5 +14,5 @@ I use **program analysis** and **language models** to study software security an
 | **Nezha** | [CVE-2026-145092](https://cveawg.mitre.org/api/cve/CVE-2026-145092) · [Project advisory](https://github.com/nezhahq/nezha/security/advisories/GHSA-8fgr-wx8p-v6q7) |
 | **File Browser** | [CVE-2026-72838](https://cveawg.mitre.org/api/cve/CVE-2026-72838) · [Project advisory](https://github.com/filebrowser/filebrowser/security/advisories/GHSA-ffv3-7h97-993q) |
 | **Harbor** | [Registry uploads](https://github.com/goharbor/harbor/security/advisories/GHSA-wjpm-hv5w-gxr6) · [Authentication](https://github.com/goharbor/harbor/security/advisories/GHSA-3x7c-wf86-mjx6) · [Scanner](https://github.com/goharbor/harbor/security/advisories/GHSA-884q-mjcg-86x4) |
-
+<!-- credits:end -->
 </details>

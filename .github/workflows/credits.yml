@@ -1,0 +1,39 @@
+name: Sync public reporter credits
+
+on:
+  schedule:
+    - cron: '23 23 * * *' # 07:23 UTC+8
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-profile-credits
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'GG-Feng/GG-Feng' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Test credit counting and profile rendering
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - name: Check public CVE and GitHub credits
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -u scripts/sync.py
+      - name: Publish changed profile files
+        run: |
+          git add -- README.md assets/summit.svg assets/summit-mobile.svg
+          if git diff --cached --quiet; then
+            echo "Profile already up to date." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public reporter credits'
+          git push origin HEAD:main
+          echo "Updated README and profile artwork." >> "$GITHUB_STEP_SUMMARY"

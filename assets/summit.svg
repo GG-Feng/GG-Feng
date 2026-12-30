@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 486" width="1200" height="486" role="img" aria-labelledby="title desc">
 <title id="title">Oliver Wu • GG-Feng</title>
-<desc id="desc">Software security researcher. A coral sun sets behind an electric blue wireframe mountain range. Two published CVE reporter credits, five public advisories across three projects.</desc>
+<desc id="desc">Software security researcher. A coral sun sets behind an electric blue wireframe mountain range. <!-- stats-text -->Two published CVE reporter credits, five public advisories across three projects.</desc>
 <defs>
 <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#070e22"/><stop offset=".48" stop-color="#142144"/><stop offset="1" stop-color="#224e73"/></linearGradient>
 <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe398"/><stop offset=".37" stop-color="#ff9964"/><stop offset=".73" stop-color="#fe5374"/><stop offset="1" stop-color="#ec358c"/></linearGradient>
@@ -570,7 +570,7 @@ text{font-family:"Helvetica Neue",Arial,"Liberation Sans",sans-serif}
 <g transform="translate(880 412)" stroke="#ffab77"><path d="M1 11L21 1 41 11 21 21Z M1 21L21 31 41 21 M1 31L21 41 41 31"/></g>
 </g>
 <g font-weight="700" font-size="45" fill="#f5f7ff" letter-spacing="-1.6">
-<text x="122" y="449">02</text><text x="527" y="449">05</text><text x="942" y="449">03</text></g>
+<text x="122" y="449" id="stat-cves">02</text><text x="527" y="449" id="stat-advisories">05</text><text x="942" y="449" id="stat-projects">03</text></g>
 <g font-size="27" fill="#c7d4ec">
 <text x="191" y="443">CVE credits</text><text x="594" y="443">Advisories</text><text x="1011" y="443">Projects</text></g>
 </g></svg>
