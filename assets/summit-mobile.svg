@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 644" width="760" height="644" role="img" aria-labelledby="title desc">
 <title id="title">Oliver Wu • GG-Feng</title>
-<desc id="desc">Software security researcher. A coral sun sets behind an electric blue wireframe mountain range. <!-- stats-text -->Two published CVE reporter credits, five public advisories across three projects.</desc>
+<desc id="desc">Software security researcher. A coral sun sets behind an electric blue wireframe mountain range. <!-- stats-text -->2 published CVE credits, 5 public advisories, 3 projects.</desc>
 <defs>
 <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#070e22"/><stop offset=".48" stop-color="#142144"/><stop offset="1" stop-color="#224e73"/></linearGradient>
 <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe398"/><stop offset=".37" stop-color="#ff9964"/><stop offset=".73" stop-color="#fe5374"/><stop offset="1" stop-color="#ec358c"/></linearGradient>
