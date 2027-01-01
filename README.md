@@ -15,6 +15,6 @@ I use **program analysis** and **language models** to study software security an
 | **Harbor** | [Scanner](https://github.com/goharbor/harbor/security/advisories/GHSA-884q-mjcg-86x4) · [Authentication](https://github.com/goharbor/harbor/security/advisories/GHSA-3x7c-wf86-mjx6) · [Registry uploads](https://github.com/goharbor/harbor/security/advisories/GHSA-wjpm-hv5w-gxr6) |
 | **File Browser** | [CVE-2026-72838](https://cveawg.mitre.org/api/cve/CVE-2026-72838) · [Project advisory](https://github.com/filebrowser/filebrowser/security/advisories/GHSA-ffv3-7h97-993q) |
 
-<sub>Public records checked in December 2026. Project count covers repositories with published reporter credits.</sub>
+<sub>Public records checked in January 2027. Project count covers repositories with published reporter credits.</sub>
 <!-- credits:end -->
 </details>
